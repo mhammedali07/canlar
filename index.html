@@ -20,7 +20,7 @@
   <!-- ===================================================================== -->
   <div id="auth-screen" class="min-h-screen flex items-center justify-center p-4">
     <div class="max-w-4xl w-full grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-      
+
       <div class="text-center md:text-left space-y-4">
         <div class="inline-flex items-center gap-3">
           <div class="w-12 h-12 rounded-2xl bg-blue-600 text-white flex items-center justify-center text-2xl font-bold shadow-md">
@@ -38,10 +38,10 @@
 
       <div class="bg-white p-6 md:p-8 rounded-2xl shadow-lg border border-slate-100">
         <div class="flex border-b border-slate-200 mb-6">
-          <button id="tab-login" onclick="switchAuthTab('login')" class="flex-1 pb-3 text-center font-semibold text-blue-600 border-b-2 border-blue-600 transition">
+          <button type="button" id="tab-login" onclick="switchAuthTab('login')" class="flex-1 pb-3 text-center font-semibold text-blue-600 border-b-2 border-blue-600 transition">
             Giriş Yap
           </button>
-          <button id="tab-register" onclick="switchAuthTab('register')" class="flex-1 pb-3 text-center font-semibold text-slate-500 hover:text-slate-700 transition">
+          <button type="button" id="tab-register" onclick="switchAuthTab('register')" class="flex-1 pb-3 text-center font-semibold text-slate-500 hover:text-slate-700 transition">
             Kayıt Ol
           </button>
         </div>
@@ -105,9 +105,9 @@
     <!-- ÜST GEZİNME ÇUBUĞU (NAVBAR) -->
     <header class="sticky top-0 z-40 bg-white border-b border-slate-200 shadow-sm">
       <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
-        
+
         <div class="flex items-center gap-3">
-          <button onclick="setActiveView('feed')" class="flex items-center gap-2 focus:outline-none">
+          <button type="button" onclick="setActiveView('feed')" class="flex items-center gap-2 focus:outline-none">
             <div class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center text-xl font-bold">
               C
             </div>
@@ -119,19 +119,19 @@
         </div>
 
         <nav class="hidden md:flex items-center gap-2">
-          <button onclick="setActiveView('feed')" id="nav-btn-feed"
+          <button type="button" onclick="setActiveView('feed')" id="nav-btn-feed"
             class="px-5 py-2 rounded-xl font-semibold text-blue-600 bg-blue-50 transition">
             Ana Sayfa
           </button>
-          <button onclick="openUserProfile(currentUser.uid)" id="nav-btn-profile"
+          <button type="button" onclick="openUserProfile(currentUser.uid)" id="nav-btn-profile"
             class="px-5 py-2 rounded-xl font-semibold text-slate-600 hover:bg-slate-100 transition">
             Profilim
           </button>
-          <button onclick="setActiveView('messages')" id="nav-btn-messages"
+          <button type="button" onclick="setActiveView('messages')" id="nav-btn-messages"
             class="px-5 py-2 rounded-xl font-semibold text-slate-600 hover:bg-slate-100 transition">
             Mesajlar (DM)
           </button>
-          <button onclick="focusNewPost()"
+          <button type="button" onclick="focusNewPost()"
             class="px-5 py-2 rounded-xl font-semibold text-slate-600 hover:bg-slate-100 transition">
             Yeni Gönderi
           </button>
@@ -144,7 +144,7 @@
             </div>
             <span id="nav-username" class="hidden sm:inline text-sm font-semibold text-slate-700">Kullanıcı</span>
           </div>
-          <button onclick="handleLogout()"
+          <button type="button" onclick="handleLogout()"
             class="px-3 py-1.5 rounded-xl text-sm font-semibold text-rose-600 bg-rose-50 hover:bg-rose-100 transition">
             Çıkış Yap
           </button>
@@ -153,16 +153,16 @@
 
       <!-- Mobil Alt Menü Şeridi -->
       <div class="flex md:hidden border-t border-slate-100 bg-white">
-        <button onclick="setActiveView('feed')" id="mob-btn-feed" class="flex-1 py-2.5 text-center text-xs font-semibold text-blue-600 border-b-2 border-blue-600">
+        <button type="button" onclick="setActiveView('feed')" id="mob-btn-feed" class="flex-1 py-2.5 text-center text-xs font-semibold text-blue-600 border-b-2 border-blue-600">
           Ana Sayfa
         </button>
-        <button onclick="openUserProfile(currentUser.uid)" id="mob-btn-profile" class="flex-1 py-2.5 text-center text-xs font-semibold text-slate-500">
+        <button type="button" onclick="openUserProfile(currentUser.uid)" id="mob-btn-profile" class="flex-1 py-2.5 text-center text-xs font-semibold text-slate-500">
           Profilim
         </button>
-        <button onclick="setActiveView('messages')" id="mob-btn-messages" class="flex-1 py-2.5 text-center text-xs font-semibold text-slate-500">
+        <button type="button" onclick="setActiveView('messages')" id="mob-btn-messages" class="flex-1 py-2.5 text-center text-xs font-semibold text-slate-500">
           Mesajlar
         </button>
-        <button onclick="focusNewPost()" class="flex-1 py-2.5 text-center text-xs font-semibold text-slate-500">
+        <button type="button" onclick="focusNewPost()" class="flex-1 py-2.5 text-center text-xs font-semibold text-slate-500">
           + Paylaş
         </button>
       </div>
@@ -174,7 +174,7 @@
       <!-- SOL SÜTUN: MENÜ -->
       <aside class="hidden lg:block lg:col-span-3 space-y-2">
         <div class="bg-white rounded-2xl p-3 shadow-sm border border-slate-100 sticky top-20 space-y-1">
-          <button onclick="openUserProfile(currentUser.uid)" class="w-full flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-100 transition text-left">
+          <button type="button" onclick="openUserProfile(currentUser.uid)" class="w-full flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-100 transition text-left">
             <div id="side-avatar" class="w-9 h-9 rounded-full bg-blue-600 text-white flex-shrink-0 flex items-center justify-center font-bold overflow-hidden">
               K
             </div>
@@ -186,25 +186,25 @@
 
           <hr class="my-2 border-slate-100" />
 
-          <button onclick="setActiveView('feed')" id="side-btn-feed"
+          <button type="button" onclick="setActiveView('feed')" id="side-btn-feed"
             class="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl font-semibold bg-blue-50 text-blue-600 transition">
             <span>🏠</span>
             <span>Ana Sayfa</span>
           </button>
 
-          <button onclick="openUserProfile(currentUser.uid)" id="side-btn-profile"
+          <button type="button" onclick="openUserProfile(currentUser.uid)" id="side-btn-profile"
             class="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100 transition">
             <span>👤</span>
             <span>Profilim</span>
           </button>
 
-          <button onclick="setActiveView('messages')" id="side-btn-messages"
+          <button type="button" onclick="setActiveView('messages')" id="side-btn-messages"
             class="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100 transition">
             <span>💬</span>
             <span>Mesajlar (DM)</span>
           </button>
 
-          <button onclick="focusNewPost()"
+          <button type="button" onclick="focusNewPost()"
             class="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100 transition">
             <span>✍️</span>
             <span>Yeni Gönderi</span>
@@ -218,7 +218,7 @@
         <input type="file" id="avatar-file-input" accept="image/*" class="hidden" onchange="handleProfileMediaUpload(event, 'avatar')" />
         <input type="file" id="cover-file-input" accept="image/*" class="hidden" onchange="handleProfileMediaUpload(event, 'cover')" />
 
-        <!-- PROFİL KARTI (KENDİ PROFİLİ VEYA BAŞKA KULLANICI PROFİLİ) -->
+        <!-- PROFİL KARTI -->
         <div id="profile-header-card" class="hidden bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden">
           <div class="relative h-40 md:h-48 bg-gradient-to-r from-blue-600 to-indigo-600 group">
             <img id="prof-cover-img" src="" alt="Kapak fotoğrafı" class="hidden w-full h-full object-cover" />
@@ -277,13 +277,11 @@
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-12 min-h-[420px]">
-            <!-- Sol: Kişi Listesi -->
             <div class="md:col-span-5 border-b md:border-b-0 md:border-r border-slate-100 p-3 space-y-1.5 max-h-64 md:max-h-[460px] overflow-y-auto">
               <p class="px-2 py-1 text-[11px] font-bold uppercase tracking-wider text-slate-400">Üyeler</p>
               <div id="dm-user-list" class="space-y-1"></div>
             </div>
 
-            <!-- Sağ: Seçili Kişiyle Sohbet -->
             <div class="md:col-span-7 flex flex-col justify-between bg-slate-50/50">
               <div id="dm-chat-header" class="px-4 py-3 bg-white border-b border-slate-100 flex items-center gap-2.5">
                 <span class="text-sm font-semibold text-slate-500">Bir kişi seçin</span>
@@ -339,7 +337,7 @@
           <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
             <div class="flex items-center gap-2">
               <input type="file" id="media-input" accept="image/*,video/*" class="hidden" onchange="handleMediaSelect(event)" />
-              
+
               <button type="button" onclick="triggerFileSelect('image/*')"
                 class="flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:bg-slate-100 transition">
                 <span class="text-emerald-600 text-lg">🖼️</span>
@@ -383,7 +381,7 @@
       <aside class="hidden lg:block lg:col-span-3 space-y-4">
         <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-100 sticky top-20 space-y-4">
           <h3 class="font-bold text-slate-800 text-base border-b border-slate-100 pb-2">Canlar Özeti</h3>
-          
+
           <div class="grid grid-cols-2 gap-3 text-center">
             <div class="p-3 rounded-xl bg-blue-50">
               <p id="stat-total-posts" class="text-2xl font-extrabold text-blue-600">0</p>
@@ -420,24 +418,21 @@
     } from "https://www.gstatic.com/firebasejs/10.13.2/firebase-auth.js";
     import {
       getFirestore, collection, addDoc, query, orderBy, onSnapshot,
-      doc, setDoc, getDoc, updateDoc, deleteDoc, arrayUnion, arrayRemove, serverTimestamp
+      doc, setDoc, getDoc, updateDoc, deleteDoc, arrayUnion, arrayRemove
     } from "https://www.gstatic.com/firebasejs/10.13.2/firebase-firestore.js";
     import {
       getStorage, ref, uploadBytesResumable, getDownloadURL
     } from "https://www.gstatic.com/firebasejs/10.13.2/firebase-storage.js";
 
-    // =========================================================================
-    // [BURAYA FIREBASE AYARLARINIZI YAPIŞTIRIN]
-    // =========================================================================
     const firebaseConfig = {
-      apiKey: "BURAYA_API_KEY_YAZIN",
-      authDomain: "BURAYA_AUTH_DOMAIN_YAZIN",
-      projectId: "BURAYA_PROJECT_ID_YAZIN",
-      storageBucket: "BURAYA_STORAGE_BUCKET_YAZIN",
-      messagingSenderId: "BURAYA_SENDER_ID_YAZIN",
-      appId: "BURAYA_APP_ID_YAZIN"
+      apiKey: "AIzaSyAyC2QrhfvIHZF-MA9CXPO3Di8wbtte_GI",
+      authDomain: "canlar-adb3c.firebaseapp.com",
+      projectId: "canlar-adb3c",
+      storageBucket: "canlar-adb3c.firebasestorage.app",
+      messagingSenderId: "1080029304441",
+      appId: "1:1080029304441:web:2c43ade44a989a01a266a8",
+      measurementId: "G-NWKCV780ZN"
     };
-    // =========================================================================
 
     const isFirebaseConfigured =
       firebaseConfig.apiKey &&
@@ -452,12 +447,12 @@
     let storage = null;
 
     let currentUser = null;
-    let usersDirectory = {}; // { [uid]: { uid, name, email, photoURL, coverURL } }
+    let usersDirectory = {};
     let allPosts = [];
     let allMessages = [];
     let visiblePostLimit = POST_PAGE_SIZE;
 
-    let currentView = "feed"; // 'feed' | 'profile' | 'messages'
+    let currentView = "feed";
     let viewedProfileUid = null;
     let selectedDmPeerUid = null;
 
@@ -471,6 +466,57 @@
     const DEMO_SESSION_KEY = "canlar_demo_session_v1";
     const DEMO_POSTS_KEY = "canlar_demo_posts_v1";
     const DEMO_MESSAGES_KEY = "canlar_demo_messages_v1";
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function formatTime(ts) {
+      if (!ts) return "Az önce";
+      const d = typeof ts === "number" ? new Date(ts) : (ts.toDate ? ts.toDate() : new Date(ts));
+      if (isNaN(d.getTime())) return "Az önce";
+      return d.toLocaleString("tr-TR", { day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" });
+    }
+
+    function showAuthAlert(msg, type = "error") {
+      const box = document.getElementById("auth-alert");
+      box.textContent = msg;
+      box.className = `mb-4 p-3 rounded-lg text-sm font-medium ${
+        type === "success"
+          ? "bg-emerald-50 text-emerald-700 border border-emerald-200"
+          : "bg-rose-50 text-rose-700 border border-rose-200"
+      }`;
+      box.classList.remove("hidden");
+    }
+
+    function clearAuthAlert() {
+      document.getElementById("auth-alert").classList.add("hidden");
+    }
+
+    window.switchAuthTab = function(tab) {
+      clearAuthAlert();
+      const loginTab = document.getElementById("tab-login");
+      const regTab = document.getElementById("tab-register");
+      const loginForm = document.getElementById("login-form");
+      const regForm = document.getElementById("register-form");
+
+      if (tab === "login") {
+        loginTab.className = "flex-1 pb-3 text-center font-semibold text-blue-600 border-b-2 border-blue-600 transition";
+        regTab.className = "flex-1 pb-3 text-center font-semibold text-slate-500 hover:text-slate-700 transition";
+        loginForm.classList.remove("hidden");
+        regForm.classList.add("hidden");
+      } else {
+        regTab.className = "flex-1 pb-3 text-center font-semibold text-blue-600 border-b-2 border-blue-600 transition";
+        loginTab.className = "flex-1 pb-3 text-center font-semibold text-slate-500 hover:text-slate-700 transition";
+        regForm.classList.remove("hidden");
+        loginForm.classList.add("hidden");
+      }
+    };
 
     function initApp() {
       const modeBadge = document.getElementById("mode-badge");
@@ -504,8 +550,10 @@
               coverURL: extra.coverURL || ""
             };
             viewedProfileUid = currentUser.uid;
+            usersDirectory[currentUser.uid] = { ...currentUser };
 
             await setDoc(userDocRef, {
+              uid: currentUser.uid,
               name: currentUser.name,
               email: currentUser.email,
               photoURL: currentUser.photoURL,
@@ -516,6 +564,7 @@
             subscribeFirebaseUsers();
             subscribeFirebasePosts();
             subscribeFirebaseMessages();
+            setActiveView("feed");
           } else {
             currentUser = null;
             if (unsubscribePosts) unsubscribePosts();
@@ -544,6 +593,7 @@
           showAppScreen();
           loadDemoPosts();
           loadDemoMessages();
+          setActiveView("feed");
         } else {
           showAuthScreen();
         }
@@ -573,18 +623,6 @@
                 createdAt: Date.now() - 1800000
               }
             ]
-          },
-          {
-            id: "demo-2",
-            authorId: "sample-ayse",
-            authorName: "Ayşe Demir",
-            authorPhoto: "",
-            text: "Bugün ilk paylaşımımı yapıyorum. Herkese selamlar!",
-            mediaUrl: "",
-            mediaType: "",
-            createdAt: Date.now() - 1200000,
-            likes: [],
-            comments: []
           }
         ];
         localStorage.setItem(DEMO_POSTS_KEY, JSON.stringify(samplePosts));
@@ -607,22 +645,9 @@
 
     function loadDemoUsersDirectory() {
       const dir = {
-        "system-canlar": {
-          uid: "system-canlar",
-          name: "Canlar Ekibi",
-          email: "destek@canlar.app",
-          photoURL: "",
-          coverURL: ""
-        },
-        "sample-ayse": {
-          uid: "sample-ayse",
-          name: "Ayşe Demir",
-          email: "ayse@ornek.com",
-          photoURL: "",
-          coverURL: ""
-        }
+        "system-canlar": { uid: "system-canlar", name: "Canlar Ekibi", email: "destek@canlar.app", photoURL: "", coverURL: "" },
+        "sample-ayse": { uid: "sample-ayse", name: "Ayşe Demir", email: "ayse@ornek.com", photoURL: "", coverURL: "" }
       };
-
       const registered = JSON.parse(localStorage.getItem(DEMO_USERS_KEY) || "[]");
       registered.forEach(u => {
         dir[u.uid] = {
@@ -633,9 +658,100 @@
           coverURL: u.coverURL && u.coverURL.startsWith("blob:") ? "" : (u.coverURL || "")
         };
       });
-
       usersDirectory = dir;
     }
+
+    window.handleLogin = async function(e) {
+      e.preventDefault();
+      clearAuthAlert();
+      const email = document.getElementById("login-email").value.trim();
+      const password = document.getElementById("login-password").value;
+
+      if (isFirebaseConfigured) {
+        try {
+          await signInWithEmailAndPassword(auth, email, password);
+        } catch (err) {
+          showAuthAlert("Giriş başarısız: E-posta veya şifre hatalı.");
+        }
+      } else {
+        const users = JSON.parse(localStorage.getItem(DEMO_USERS_KEY) || "[]");
+        const found = users.find(u => u.email.toLowerCase() === email.toLowerCase() && u.password === password);
+        if (!found) {
+          showAuthAlert("Demo modunda bu bilgilerle kayıtlı hesap bulunamadı.");
+          return;
+        }
+        currentUser = { uid: found.uid, name: found.name, email: found.email, photoURL: found.photoURL || "", coverURL: found.coverURL || "" };
+        viewedProfileUid = currentUser.uid;
+        usersDirectory[currentUser.uid] = { ...currentUser };
+        localStorage.setItem(DEMO_SESSION_KEY, JSON.stringify(currentUser));
+        showAppScreen();
+        loadDemoPosts();
+        loadDemoMessages();
+        setActiveView("feed");
+      }
+    };
+
+    window.handleRegister = async function(e) {
+      e.preventDefault();
+      clearAuthAlert();
+      const name = document.getElementById("reg-name").value.trim();
+      const email = document.getElementById("reg-email").value.trim();
+      const password = document.getElementById("reg-password").value;
+
+      if (isFirebaseConfigured) {
+        try {
+          const cred = await createUserWithEmailAndPassword(auth, email, password);
+          await updateProfile(cred.user, { displayName: name });
+          await setDoc(doc(db, "users", cred.user.uid), {
+            uid: cred.user.uid,
+            name,
+            email,
+            photoURL: "",
+            coverURL: ""
+          });
+        } catch (err) {
+          showAuthAlert("Kayıt oluşturulamadı: " + (err.message || "Bilgileri kontrol edin."));
+        }
+      } else {
+        const users = JSON.parse(localStorage.getItem(DEMO_USERS_KEY) || "[]");
+        if (users.some(u => u.email.toLowerCase() === email.toLowerCase())) {
+          showAuthAlert("Bu e-posta adresi zaten kayıtlı.");
+          return;
+        }
+        const newUser = { uid: "demo-" + Date.now(), name, email, password, photoURL: "", coverURL: "" };
+        users.push(newUser);
+        localStorage.setItem(DEMO_USERS_KEY, JSON.stringify(users));
+        currentUser = { uid: newUser.uid, name: newUser.name, email: newUser.email, photoURL: "", coverURL: "" };
+        viewedProfileUid = currentUser.uid;
+        usersDirectory[currentUser.uid] = { ...currentUser };
+        localStorage.setItem(DEMO_SESSION_KEY, JSON.stringify(currentUser));
+        showAppScreen();
+        loadDemoPosts();
+        loadDemoMessages();
+        setActiveView("feed");
+      }
+    };
+
+    window.quickDemoLogin = function() {
+      currentUser = { uid: "demo-user", name: "Misafir Üye", email: "misafir@canlar.app", photoURL: "", coverURL: "" };
+      viewedProfileUid = currentUser.uid;
+      usersDirectory[currentUser.uid] = { ...currentUser };
+      localStorage.setItem(DEMO_SESSION_KEY, JSON.stringify(currentUser));
+      showAppScreen();
+      loadDemoPosts();
+      loadDemoMessages();
+      setActiveView("feed");
+    };
+
+    window.handleLogout = async function() {
+      if (isFirebaseConfigured && auth) {
+        await signOut(auth);
+      } else {
+        localStorage.removeItem(DEMO_SESSION_KEY);
+        currentUser = null;
+        showAuthScreen();
+      }
+    };
 
     function showAuthScreen() {
       document.getElementById("auth-screen").classList.remove("hidden");
@@ -650,7 +766,7 @@
 
     function buildAvatarBadgeHtml(photoURL, name, sizeClass = "w-10 h-10 text-base") {
       if (photoURL) {
-        return `<img src="${photoURL}" alt="${escapeHtml(name)}" class="${sizeClass} rounded-full object-cover flex-shrink-0 border border-slate-200" />`;
+        return `<img src="${escapeHtml(photoURL)}" alt="${escapeHtml(name)}" class="${sizeClass} rounded-full object-cover flex-shrink-0 border border-slate-200" />`;
       }
       const initial = (name || "K").charAt(0).toUpperCase();
       return `<div class="${sizeClass} rounded-full bg-blue-600 text-white flex-shrink-0 flex items-center justify-center font-bold">${escapeHtml(initial)}</div>`;
@@ -659,7 +775,7 @@
     function renderAvatarContent(el, photoURL, name) {
       if (!el) return;
       if (photoURL) {
-        el.innerHTML = `<img src="${photoURL}" alt="${escapeHtml(name)}" class="w-full h-full object-cover" />`;
+        el.innerHTML = `<img src="${escapeHtml(photoURL)}" alt="${escapeHtml(name)}" class="w-full h-full object-cover" />`;
       } else {
         el.textContent = (name || "K").charAt(0).toUpperCase();
       }
@@ -667,267 +783,547 @@
 
     function updateCurrentUserHeaderVisuals() {
       if (!currentUser) return;
-      renderAvatarContent(document.getElementById("nav-avatar"), currentUser.photoURL, currentUser.name);
-      renderAvatarContent(document.getElementById("side-avatar"), currentUser.photoURL, currentUser.name);
-      renderAvatarContent(document.getElementById("composer-avatar"), currentUser.photoURL, currentUser.name);
       document.getElementById("nav-username").textContent = currentUser.name;
       document.getElementById("side-username").textContent = currentUser.name;
       document.getElementById("side-email").textContent = currentUser.email;
+      renderAvatarContent(document.getElementById("nav-avatar"), currentUser.photoURL, currentUser.name);
+      renderAvatarContent(document.getElementById("side-avatar"), currentUser.photoURL, currentUser.name);
+      renderAvatarContent(document.getElementById("composer-avatar"), currentUser.photoURL, currentUser.name);
     }
 
-    function renderProfileCard() {
-      const targetUid = viewedProfileUid || currentUser.uid;
-      const isOwn = targetUid === currentUser.uid;
-      const profileData = isOwn
-        ? currentUser
-        : (usersDirectory[targetUid] || {
-            uid: targetUid,
-            name: "Canlar Üyesi",
-            email: "Üye Profili",
-            photoURL: "",
-            coverURL: ""
-          });
+    function subscribeFirebaseUsers() {
+      if (unsubscribeUsers) unsubscribeUsers();
+      unsubscribeUsers = onSnapshot(collection(db, "users"), (snap) => {
+        const nextDir = {};
+        snap.forEach((d) => {
+          nextDir[d.id] = { uid: d.id, ...d.data() };
+        });
+        if (currentUser && !nextDir[currentUser.uid]) {
+          nextDir[currentUser.uid] = { ...currentUser };
+        }
+        usersDirectory = nextDir;
+        if (currentUser && usersDirectory[currentUser.uid]) {
+          currentUser = { ...currentUser, ...usersDirectory[currentUser.uid] };
+          updateCurrentUserHeaderVisuals();
+        }
+        renderDmUserList();
+        renderPosts();
+        if (currentView === "profile") renderProfileHeader();
+      });
+    }
 
-      renderAvatarContent(document.getElementById("prof-avatar"), profileData.photoURL, profileData.name);
-      document.getElementById("prof-name").textContent = profileData.name;
-      document.getElementById("prof-email").textContent = isOwn ? profileData.email : "Canlar Üyesi";
+    function subscribeFirebasePosts() {
+      if (unsubscribePosts) unsubscribePosts();
+      const q = query(collection(db, "posts"), orderBy("createdAt", "desc"));
+      unsubscribePosts = onSnapshot(q, (snap) => {
+        allPosts = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+        renderPosts();
+        updateStats();
+        if (currentView === "profile") renderProfileHeader();
+      });
+    }
+
+    function subscribeFirebaseMessages() {
+      if (unsubscribeMessages) unsubscribeMessages();
+      const q = query(collection(db, "messages"), orderBy("createdAt", "asc"));
+      unsubscribeMessages = onSnapshot(q, (snap) => {
+        allMessages = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+        renderDmMessages();
+      });
+    }
+
+    function loadDemoPosts() {
+      allPosts = JSON.parse(localStorage.getItem(DEMO_POSTS_KEY) || "[]").sort((a, b) => b.createdAt - a.createdAt);
+      renderPosts();
+      updateStats();
+    }
+
+    function saveDemoPosts() {
+      localStorage.setItem(DEMO_POSTS_KEY, JSON.stringify(allPosts));
+    }
+
+    function loadDemoMessages() {
+      allMessages = JSON.parse(localStorage.getItem(DEMO_MESSAGES_KEY) || "[]").sort((a, b) => a.createdAt - b.createdAt);
+      renderDmMessages();
+    }
+
+    function saveDemoMessages() {
+      localStorage.setItem(DEMO_MESSAGES_KEY, JSON.stringify(allMessages));
+    }
+
+    window.setActiveView = function(view) {
+      currentView = view;
+      const profileCard = document.getElementById("profile-header-card");
+      const dmSection = document.getElementById("dm-section");
+      const createCard = document.getElementById("create-post-card");
+      const feedWrapper = document.getElementById("feed-wrapper");
+
+      profileCard.classList.add("hidden");
+      dmSection.classList.add("hidden");
+
+      if (view === "feed") {
+        createCard.classList.remove("hidden");
+        feedWrapper.classList.remove("hidden");
+        document.getElementById("feed-title").textContent = "Son Paylaşımlar";
+        renderPosts();
+      } else if (view === "profile") {
+        profileCard.classList.remove("hidden");
+        feedWrapper.classList.remove("hidden");
+        const isOwn = viewedProfileUid === currentUser.uid;
+        createCard.classList.toggle("hidden", !isOwn);
+        renderProfileHeader();
+        renderPosts();
+      } else if (view === "messages") {
+        dmSection.classList.remove("hidden");
+        createCard.classList.add("hidden");
+        feedWrapper.classList.add("hidden");
+        renderDmUserList();
+        renderDmMessages();
+      }
+    };
+
+    window.openUserProfile = function(uid) {
+      viewedProfileUid = uid || currentUser.uid;
+      setActiveView("profile");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+
+    window.focusNewPost = function() {
+      if (currentView === "messages") setActiveView("feed");
+      const ta = document.getElementById("post-text");
+      ta.scrollIntoView({ behavior: "smooth", block: "center" });
+      setTimeout(() => ta.focus(), 200);
+    };
+
+    function renderProfileHeader() {
+      const uid = viewedProfileUid || currentUser.uid;
+      const userObj = usersDirectory[uid] || (uid === currentUser.uid ? currentUser : { uid, name: "Üye", email: "", photoURL: "", coverURL: "" });
+      const isOwn = uid === currentUser.uid;
+
+      document.getElementById("prof-name").textContent = userObj.name || "Üye";
+      document.getElementById("prof-email").textContent = userObj.email || "";
+      renderAvatarContent(document.getElementById("prof-avatar"), userObj.photoURL, userObj.name);
 
       const coverImg = document.getElementById("prof-cover-img");
-      if (profileData.coverURL) {
-        coverImg.src = profileData.coverURL;
+      if (userObj.coverURL) {
+        coverImg.src = userObj.coverURL;
         coverImg.classList.remove("hidden");
       } else {
         coverImg.src = "";
         coverImg.classList.add("hidden");
       }
 
-      // Kendi profiliyse fotoğraf değiştirme butonlarını göster, başkasının profiliyse DM butonunu göster
       document.getElementById("btn-change-cover").classList.toggle("hidden", !isOwn);
       document.getElementById("btn-change-avatar").classList.toggle("hidden", !isOwn);
 
       const dmBtn = document.getElementById("btn-dm-from-profile");
       if (!isOwn) {
         dmBtn.classList.remove("hidden");
-        dmBtn.onclick = () => openDirectMessageWith(targetUid);
+        dmBtn.onclick = () => openDirectMessageWith(uid);
       } else {
         dmBtn.classList.add("hidden");
       }
 
-      const userPostCount = allPosts.filter(p => p.authorId === targetUid).length;
+      const userPostCount = allPosts.filter(p => p.authorId === uid).length;
       document.getElementById("prof-post-count").textContent = `${userPostCount} Gönderi`;
+      document.getElementById("feed-title").textContent = isOwn ? "Paylaşımlarım" : `${userObj.name} Adlı Üyenin Paylaşımları`;
     }
 
-    // DİĞER KULLANICININ PROFİLİNİ AÇMA
-    window.openUserProfile = function(uid) {
-      if (!uid) return;
-      viewedProfileUid = uid;
-      visiblePostLimit = POST_PAGE_SIZE;
-      setActiveView("profile");
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    };
+    window.handleProfileMediaUpload = async function(event, kind) {
+      const file = event.target.files[0];
+      event.target.value = "";
+      if (!file || !currentUser) return;
 
-    window.handleProfileMediaUpload = async function(e, type) {
-      const file = e.target.files[0];
-      if (!file || !file.type.startsWith("image/")) return;
+      const isAvatar = kind === "avatar";
+      const badge = document.getElementById(isAvatar ? "avatar-uploading-text" : "cover-uploading-badge");
+      badge.classList.remove("hidden");
 
-      const isAvatar = type === "avatar";
-      const avatarLoader = document.getElementById("avatar-uploading-text");
-      const coverLoader = document.getElementById("cover-uploading-badge");
-
-      if (isAvatar) avatarLoader.classList.remove("hidden");
-      else coverLoader.classList.remove("hidden");
-
-      if (isFirebaseConfigured) {
-        try {
-          const storagePath = `profiles/${currentUser.uid}/${type}_${Date.now()}_${file.name}`;
-          const downloadURL = await uploadRawFileToFirebase(file, storagePath);
-
-          const updatePayload = isAvatar ? { photoURL: downloadURL } : { coverURL: downloadURL };
-          await setDoc(doc(db, "users", currentUser.uid), updatePayload, { merge: true });
-
-          if (isAvatar && auth.currentUser) {
-            await updateProfile(auth.currentUser, { photoURL: downloadURL });
-            currentUser.photoURL = downloadURL;
-          } else {
-            currentUser.coverURL = downloadURL;
-          }
-          usersDirectory[currentUser.uid] = { ...currentUser };
-
-          updateCurrentUserHeaderVisuals();
-          renderProfileCard();
-          renderPosts();
-        } catch (err) {
-          alert("Fotoğraf yüklenirken hata oluştu: " + err.message);
-        } finally {
-          avatarLoader.classList.add("hidden");
-          coverLoader.classList.add("hidden");
-          e.target.value = "";
-        }
-      } else {
-        const oldUrl = isAvatar ? currentUser.photoURL : currentUser.coverURL;
-        if (oldUrl && oldUrl.startsWith("blob:")) URL.revokeObjectURL(oldUrl);
-
-        const blobUrl = URL.createObjectURL(file);
-        if (isAvatar) {
-          currentUser.photoURL = blobUrl;
-          allPosts.forEach(p => {
-            if (p.authorId === currentUser.uid) p.authorPhoto = blobUrl;
-            if (p.comments) {
-              p.comments.forEach(c => {
-                if (c.authorId === currentUser.uid) c.authorPhoto = blobUrl;
-              });
-            }
+      try {
+        let url = "";
+        if (isFirebaseConfigured && storage) {
+          const path = `profiles/${currentUser.uid}/${kind}_${Date.now()}_${file.name}`;
+          const storageRef = ref(storage, path);
+          const task = uploadBytesResumable(storageRef, file);
+          await new Promise((resolve, reject) => {
+            task.on("state_changed", null, reject, async () => {
+              url = await getDownloadURL(task.snapshot.ref);
+              resolve();
+            });
           });
+          await setDoc(doc(db, "users", currentUser.uid), {
+            [isAvatar ? "photoURL" : "coverURL"]: url
+          }, { merge: true });
         } else {
-          currentUser.coverURL = blobUrl;
+          url = URL.createObjectURL(file);
         }
-        usersDirectory[currentUser.uid] = { ...currentUser };
 
+        if (isAvatar) currentUser.photoURL = url;
+        else currentUser.coverURL = url;
+
+        usersDirectory[currentUser.uid] = { ...currentUser };
         updateCurrentUserHeaderVisuals();
-        renderProfileCard();
+        renderProfileHeader();
         renderPosts();
-        renderDmUserList();
-        avatarLoader.classList.add("hidden");
-        coverLoader.classList.add("hidden");
-        e.target.value = "";
+        if (!isFirebaseConfigured) {
+          localStorage.setItem(DEMO_SESSION_KEY, JSON.stringify(currentUser));
+        }
+      } finally {
+        badge.classList.add("hidden");
       }
     };
 
-    function uploadRawFileToFirebase(file, storagePath, onProgress = null) {
-      return new Promise((resolve, reject) => {
-        const storageRef = ref(storage, storagePath);
-        const uploadTask = uploadBytesResumable(storageRef, file);
+    window.triggerFileSelect = function(accept) {
+      const input = document.getElementById("media-input");
+      input.accept = accept;
+      input.click();
+    };
 
-        uploadTask.on(
-          "state_changed",
-          (snapshot) => {
-            if (onProgress) {
-              const pct = Math.round((snapshot.bytesTransferred / snapshot.totalBytes) * 100);
-              onProgress(pct);
-            }
-          },
-          (error) => reject(error),
-          async () => {
-            const url = await getDownloadURL(uploadTask.snapshot.ref);
-            resolve(url);
-          }
-        );
-      });
+    window.handleMediaSelect = function(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      selectedFile = file;
+      selectedMediaType = file.type.startsWith("video/") ? "video" : "image";
+
+      const url = URL.createObjectURL(file);
+      const wrap = document.getElementById("media-preview-wrapper");
+      const img = document.getElementById("image-preview");
+      const vid = document.getElementById("video-preview");
+
+      wrap.classList.remove("hidden");
+      if (selectedMediaType === "image") {
+        img.src = url;
+        img.classList.remove("hidden");
+        vid.classList.add("hidden");
+        vid.removeAttribute("src");
+      } else {
+        vid.src = url;
+        vid.classList.remove("hidden");
+        img.classList.add("hidden");
+        img.removeAttribute("src");
+      }
+    };
+
+    window.clearSelectedMedia = function() {
+      selectedFile = null;
+      selectedMediaType = null;
+      document.getElementById("media-input").value = "";
+      document.getElementById("media-preview-wrapper").classList.add("hidden");
+      const img = document.getElementById("image-preview");
+      const vid = document.getElementById("video-preview");
+      img.classList.add("hidden");
+      img.src = "";
+      vid.classList.add("hidden");
+      vid.src = "";
+    };
+
+    window.publishPost = async function() {
+      if (!currentUser) return;
+      const textEl = document.getElementById("post-text");
+      const text = textEl.value.trim();
+      if (!text && !selectedFile) return;
+
+      const btn = document.getElementById("publish-btn");
+      btn.disabled = true;
+
+      let mediaUrl = "";
+      let mediaType = "";
+
+      if (selectedFile) {
+        mediaType = selectedMediaType;
+        if (isFirebaseConfigured && storage) {
+          const progressWrap = document.getElementById("upload-progress-wrap");
+          const progressBar = document.getElementById("upload-progress-bar");
+          const progressText = document.getElementById("upload-progress-text");
+          progressWrap.classList.remove("hidden");
+
+          const path = `posts/${currentUser.uid}/${Date.now()}_${selectedFile.name}`;
+          const storageRef = ref(storage, path);
+          const task = uploadBytesResumable(storageRef, selectedFile);
+
+          await new Promise((resolve, reject) => {
+            task.on("state_changed",
+              (snap) => {
+                const pct = Math.round((snap.bytesTransferred / snap.totalBytes) * 100);
+                progressBar.style.width = pct + "%";
+                progressText.textContent = `%${pct}`;
+              },
+              reject,
+              async () => {
+                mediaUrl = await getDownloadURL(task.snapshot.ref);
+                resolve();
+              }
+            );
+          });
+          progressWrap.classList.add("hidden");
+        } else {
+          mediaUrl = URL.createObjectURL(selectedFile);
+        }
+      }
+
+      if (isFirebaseConfigured && db) {
+        await addDoc(collection(db, "posts"), {
+          authorId: currentUser.uid,
+          authorName: currentUser.name,
+          authorPhoto: currentUser.photoURL || "",
+          text,
+          mediaUrl,
+          mediaType,
+          createdAt: Date.now(),
+          likes: [],
+          comments: []
+        });
+      } else {
+        const newPost = {
+          id: "post-" + Date.now(),
+          authorId: currentUser.uid,
+          authorName: currentUser.name,
+          authorPhoto: currentUser.photoURL || "",
+          text,
+          mediaUrl,
+          mediaType,
+          createdAt: Date.now(),
+          likes: [],
+          comments: []
+        };
+        allPosts = [newPost, ...allPosts];
+        saveDemoPosts();
+        renderPosts();
+        updateStats();
+      }
+
+      textEl.value = "";
+      clearSelectedMedia();
+      btn.disabled = false;
+    };
+
+    window.toggleLike = async function(postId) {
+      if (!currentUser) return;
+      const post = allPosts.find(p => p.id === postId);
+      if (!post) return;
+      const likes = Array.isArray(post.likes) ? post.likes : [];
+      const alreadyLiked = likes.includes(currentUser.uid);
+
+      if (isFirebaseConfigured && db) {
+        const refDoc = doc(db, "posts", postId);
+        await updateDoc(refDoc, {
+          likes: alreadyLiked ? arrayRemove(currentUser.uid) : arrayUnion(currentUser.uid)
+        });
+      } else {
+        post.likes = alreadyLiked ? likes.filter(id => id !== currentUser.uid) : [...likes, currentUser.uid];
+        saveDemoPosts();
+        renderPosts();
+        updateStats();
+      }
+    };
+
+    window.addComment = async function(e, postId) {
+      e.preventDefault();
+      if (!currentUser) return;
+      const input = document.getElementById(`comment-input-${postId}`);
+      const text = input.value.trim();
+      if (!text) return;
+
+      const commentObj = {
+        id: "c-" + Date.now(),
+        authorId: currentUser.uid,
+        authorName: currentUser.name,
+        authorPhoto: currentUser.photoURL || "",
+        text,
+        createdAt: Date.now()
+      };
+
+      if (isFirebaseConfigured && db) {
+        await updateDoc(doc(db, "posts", postId), {
+          comments: arrayUnion(commentObj)
+        });
+      } else {
+        const post = allPosts.find(p => p.id === postId);
+        if (post) {
+          post.comments = Array.isArray(post.comments) ? [...post.comments, commentObj] : [commentObj];
+          saveDemoPosts();
+          renderPosts();
+        }
+      }
+      input.value = "";
+    };
+
+    window.deleteComment = async function(postId, commentId) {
+      if (!currentUser) return;
+      const post = allPosts.find(p => p.id === postId);
+      if (!post || !Array.isArray(post.comments)) return;
+      const target = post.comments.find(c => c.id === commentId);
+      if (!target || target.authorId !== currentUser.uid) return;
+
+      if (isFirebaseConfigured && db) {
+        await updateDoc(doc(db, "posts", postId), {
+          comments: arrayRemove(target)
+        });
+      } else {
+        post.comments = post.comments.filter(c => c.id !== commentId);
+        saveDemoPosts();
+        renderPosts();
+      }
+    };
+
+    window.deletePost = async function(postId) {
+      if (!currentUser) return;
+      const post = allPosts.find(p => p.id === postId);
+      if (!post || post.authorId !== currentUser.uid) return;
+
+      if (isFirebaseConfigured && db) {
+        await deleteDoc(doc(db, "posts", postId));
+      } else {
+        allPosts = allPosts.filter(p => p.id !== postId);
+        saveDemoPosts();
+        renderPosts();
+        updateStats();
+      }
+    };
+
+    window.loadMorePosts = function() {
+      visiblePostLimit += POST_PAGE_SIZE;
+      renderPosts();
+    };
+
+    function renderPosts() {
+      const container = document.getElementById("posts-container");
+      const countEl = document.getElementById("feed-count");
+      const loadMoreWrap = document.getElementById("load-more-wrap");
+      if (!container || !currentUser) return;
+
+      const list = currentView === "profile"
+        ? allPosts.filter(p => p.authorId === (viewedProfileUid || currentUser.uid))
+        : allPosts;
+
+      countEl.textContent = `${list.length} gönderi`;
+      const slice = list.slice(0, visiblePostLimit);
+      loadMoreWrap.classList.toggle("hidden", list.length <= visiblePostLimit);
+
+      if (slice.length === 0) {
+        container.innerHTML = `<div class="bg-white rounded-2xl p-8 text-center text-slate-400 text-sm border border-slate-100">Henüz gösterilecek gönderi yok.</div>`;
+        return;
+      }
+
+      container.innerHTML = slice.map(post => {
+        const author = usersDirectory[post.authorId] || {};
+        const authorName = author.name || post.authorName || "Üye";
+        const authorPhoto = author.photoURL || post.authorPhoto || "";
+        const likes = Array.isArray(post.likes) ? post.likes : [];
+        const isLiked = likes.includes(currentUser.uid);
+        const comments = Array.isArray(post.comments) ? post.comments : [];
+        const isOwner = post.authorId === currentUser.uid;
+
+        let mediaHtml = "";
+        if (post.mediaUrl && post.mediaType === "image") {
+          mediaHtml = `<div class="mt-3 rounded-xl overflow-hidden bg-slate-100 border border-slate-100"><img src="${escapeHtml(post.mediaUrl)}" alt="Gönderi görseli" class="w-full max-h-[460px] object-contain mx-auto" /></div>`;
+        } else if (post.mediaUrl && post.mediaType === "video") {
+          mediaHtml = `<div class="mt-3 rounded-xl overflow-hidden bg-black border border-slate-100"><video src="${escapeHtml(post.mediaUrl)}" controls preload="metadata" class="w-full max-h-[460px] mx-auto"></video></div>`;
+        }
+
+        const commentsHtml = comments.map(c => {
+          const cAuthor = usersDirectory[c.authorId] || {};
+          const cName = cAuthor.name || c.authorName || "Üye";
+          const cPhoto = cAuthor.photoURL || c.authorPhoto || "";
+          const canDelComment = c.authorId === currentUser.uid;
+          return `
+            <div class="flex items-start gap-2 bg-slate-50 p-2.5 rounded-xl text-xs">
+              <button type="button" onclick="openUserProfile('${escapeHtml(c.authorId)}')" class="flex-shrink-0">
+                ${buildAvatarBadgeHtml(cPhoto, cName, "w-7 h-7 text-xs")}
+              </button>
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between gap-2">
+                  <button type="button" onclick="openUserProfile('${escapeHtml(c.authorId)}')" class="font-bold text-slate-800 hover:underline truncate">${escapeHtml(cName)}</button>
+                  ${canDelComment ? `<button type="button" onclick="deleteComment('${escapeHtml(post.id)}', '${escapeHtml(c.id)}')" class="text-rose-500 hover:underline text-[11px]">Sil</button>` : ""}
+                </div>
+                <p class="text-slate-700 mt-0.5 break-words">${escapeHtml(c.text)}</p>
+              </div>
+            </div>
+          `;
+        }).join("");
+
+        return `
+          <article class="bg-white rounded-2xl p-4 md:p-5 shadow-sm border border-slate-100 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-3 min-w-0">
+                <button type="button" onclick="openUserProfile('${escapeHtml(post.authorId)}')" class="flex-shrink-0">
+                  ${buildAvatarBadgeHtml(authorPhoto, authorName, "w-10 h-10 text-sm")}
+                </button>
+                <div class="min-w-0">
+                  <button type="button" onclick="openUserProfile('${escapeHtml(post.authorId)}')" class="font-bold text-slate-800 hover:underline block truncate text-left">${escapeHtml(authorName)}</button>
+                  <p class="text-xs text-slate-400">${escapeHtml(formatTime(post.createdAt))}</p>
+                </div>
+              </div>
+              ${isOwner ? `<button type="button" onclick="deletePost('${escapeHtml(post.id)}')" class="text-xs font-semibold text-rose-600 hover:bg-rose-50 px-2.5 py-1 rounded-lg transition">Sil</button>` : ""}
+            </div>
+
+            ${post.text ? `<p class="text-sm md:text-base text-slate-800 whitespace-pre-line break-words">${escapeHtml(post.text)}</p>` : ""}
+            ${mediaHtml}
+
+            <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+              <span>${likes.length} Beğeni</span>
+              <span>${comments.length} Yorum</span>
+            </div>
+
+            <div class="flex items-center gap-2 border-t border-b border-slate-100 py-1.5">
+              <button type="button" onclick="toggleLike('${escapeHtml(post.id)}')"
+                class="flex-1 py-1.5 rounded-xl font-semibold text-sm flex items-center justify-center gap-1.5 transition ${isLiked ? "text-blue-600 bg-blue-50" : "text-slate-600 hover:bg-slate-100"}">
+                <span>${isLiked ? "👍" : "🤍"}</span>
+                <span>Beğen</span>
+              </button>
+              <button type="button" onclick="document.getElementById('comment-input-${escapeHtml(post.id)}').focus()"
+                class="flex-1 py-1.5 rounded-xl font-semibold text-sm text-slate-600 hover:bg-slate-100 flex items-center justify-center gap-1.5 transition">
+                <span>💬</span>
+                <span>Yorum Yap</span>
+              </button>
+            </div>
+
+            <div class="space-y-2">
+              ${commentsHtml}
+              <form onsubmit="addComment(event, '${escapeHtml(post.id)}')" class="flex items-center gap-2 pt-1">
+                <input type="text" id="comment-input-${escapeHtml(post.id)}" required placeholder="Yorum yaz..."
+                  class="flex-1 px-3.5 py-2 rounded-full bg-slate-100 text-xs focus:bg-white focus:ring-2 focus:ring-blue-500 outline-none" />
+                <button type="submit" class="px-3.5 py-2 rounded-full bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition">
+                  Gönder
+                </button>
+              </form>
+            </div>
+          </article>
+        `;
+      }).join("");
     }
 
-    // GÖRÜNÜM YÖNETİMİ
-    window.setActiveView = function(view) {
-      currentView = view;
-      if (view === "profile" && !viewedProfileUid) {
-        viewedProfileUid = currentUser.uid;
-      }
+    function updateStats() {
+      const totalPosts = allPosts.length;
+      const totalLikes = allPosts.reduce((acc, p) => acc + (Array.isArray(p.likes) ? p.likes.length : 0), 0);
+      document.getElementById("stat-total-posts").textContent = totalPosts;
+      document.getElementById("stat-total-likes").textContent = totalLikes;
+    }
 
-      const profCard = document.getElementById("profile-header-card");
-      const dmSection = document.getElementById("dm-section");
-      const createCard = document.getElementById("create-post-card");
-      const feedWrapper = document.getElementById("feed-wrapper");
-      const feedTitle = document.getElementById("feed-title");
-
-      const isFeed = view === "feed";
-      const isProfile = view === "profile";
-      const isMessages = view === "messages";
-      const isOwnProfile = isProfile && viewedProfileUid === currentUser.uid;
-
-      // Navigasyon vurguları
-      document.getElementById("nav-btn-feed").className = isFeed
-        ? "px-5 py-2 rounded-xl font-semibold text-blue-600 bg-blue-50 transition"
-        : "px-5 py-2 rounded-xl font-semibold text-slate-600 hover:bg-slate-100 transition";
-      document.getElementById("nav-btn-profile").className = isOwnProfile
-        ? "px-5 py-2 rounded-xl font-semibold text-blue-600 bg-blue-50 transition"
-        : "px-5 py-2 rounded-xl font-semibold text-slate-600 hover:bg-slate-100 transition";
-      document.getElementById("nav-btn-messages").className = isMessages
-        ? "px-5 py-2 rounded-xl font-semibold text-blue-600 bg-blue-50 transition"
-        : "px-5 py-2 rounded-xl font-semibold text-slate-600 hover:bg-slate-100 transition";
-
-      document.getElementById("side-btn-feed").className = isFeed
-        ? "w-full flex items-center gap-3 px-3 py-2.5 rounded-xl font-semibold bg-blue-50 text-blue-600 transition"
-        : "w-full flex items-center gap-3 px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100 transition";
-      document.getElementById("side-btn-profile").className = isOwnProfile
-        ? "w-full flex items-center gap-3 px-3 py-2.5 rounded-xl font-semibold bg-blue-50 text-blue-600 transition"
-        : "w-full flex items-center gap-3 px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100 transition";
-      document.getElementById("side-btn-messages").className = isMessages
-        ? "w-full flex items-center gap-3 px-3 py-2.5 rounded-xl font-semibold bg-blue-50 text-blue-600 transition"
-        : "w-full flex items-center gap-3 px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100 transition";
-
-      document.getElementById("mob-btn-feed").className = isFeed
-        ? "flex-1 py-2.5 text-center text-xs font-semibold text-blue-600 border-b-2 border-blue-600"
-        : "flex-1 py-2.5 text-center text-xs font-semibold text-slate-500";
-      document.getElementById("mob-btn-profile").className = isOwnProfile
-        ? "flex-1 py-2.5 text-center text-xs font-semibold text-blue-600 border-b-2 border-blue-600"
-        : "flex-1 py-2.5 text-center text-xs font-semibold text-slate-500";
-      document.getElementById("mob-btn-messages").className = isMessages
-        ? "flex-1 py-2.5 text-center text-xs font-semibold text-blue-600 border-b-2 border-blue-600"
-        : "flex-1 py-2.5 text-center text-xs font-semibold text-slate-500";
-
-      profCard.classList.toggle("hidden", !isProfile);
-      dmSection.classList.toggle("hidden", !isMessages);
-      feedWrapper.classList.toggle("hidden", isMessages);
-      createCard.classList.toggle("hidden", isMessages || (isProfile && !isOwnProfile));
-
-      if (isProfile) {
-        renderProfileCard();
-        const targetName = isOwnProfile ? "Senin" : ((usersDirectory[viewedProfileUid]?.name || "Kullanıcının") + "");
-        feedTitle.textContent = isOwnProfile ? "Senin Paylaşımların" : `${targetName} Paylaşımları`;
-        renderPosts();
-      } else if (isFeed) {
-        feedTitle.textContent = "Son Paylaşımlar";
-        renderPosts();
-      } else if (isMessages) {
-        renderDmUserList();
-        renderDmMessages();
-      }
-    };
-
-    window.focusNewPost = function() {
-      viewedProfileUid = currentUser.uid;
-      setActiveView("feed");
-      const textarea = document.getElementById("post-text");
-      textarea.scrollIntoView({ behavior: "smooth", block: "center" });
-      textarea.focus();
-    };
-
-    // KİŞİYE ÖZEL MESAJLAŞMA (DM) MANTIĞI
     window.openDirectMessageWith = function(peerUid) {
-      if (!peerUid || peerUid === currentUser.uid) return;
       selectedDmPeerUid = peerUid;
       setActiveView("messages");
     };
 
     function renderDmUserList() {
-      const listEl = document.getElementById("dm-user-list");
+      const box = document.getElementById("dm-user-list");
+      if (!box || !currentUser) return;
       const peers = Object.values(usersDirectory).filter(u => u.uid !== currentUser.uid);
 
-      // Gönderilerde geçen ama henüz dizinde olmayan kullanıcıları da ekle
-      allPosts.forEach(p => {
-        if (p.authorId && p.authorId !== currentUser.uid && !peers.some(x => x.uid === p.authorId)) {
-          peers.push({
-            uid: p.authorId,
-            name: p.authorName || "Canlar Üyesi",
-            photoURL: p.authorPhoto || ""
-          });
-        }
-      });
-
       if (peers.length === 0) {
-        listEl.innerHTML = `<p class="text-xs text-slate-400 p-2">Mesajlaşabileceğiniz başka üye henüz bulunmuyor.</p>`;
+        box.innerHTML = `<p class="text-xs text-slate-400 px-2 py-4">Henüz başka kayıtlı üye yok.</p>`;
         return;
       }
 
-      listEl.innerHTML = peers.map(peer => {
-        const active = selectedDmPeerUid === peer.uid;
-        const avatar = buildAvatarBadgeHtml(peer.photoURL, peer.name, "w-9 h-9 text-sm");
+      box.innerHTML = peers.map(u => {
+        const active = selectedDmPeerUid === u.uid;
         return `
-          <button type="button" onclick="selectDmPeer('${peer.uid}')"
-            class="w-full flex items-center gap-2.5 p-2 rounded-xl text-left transition ${
-              active ? "bg-blue-50 text-blue-700 font-bold" : "hover:bg-slate-100 text-slate-700"
-            }">
-            ${avatar}
-            <span class="truncate text-sm">${escapeHtml(peer.name)}</span>
+          <button type="button" onclick="selectDmPeer('${escapeHtml(u.uid)}')"
+            class="w-full flex items-center gap-2.5 p-2 rounded-xl text-left transition ${active ? "bg-blue-50 text-blue-700 font-semibold" : "hover:bg-slate-100 text-slate-700"}">
+            ${buildAvatarBadgeHtml(u.photoURL, u.name, "w-8 h-8 text-xs")}
+            <div class="min-w-0 flex-1">
+              <p class="text-xs font-bold truncate">${escapeHtml(u.name)}</p>
+              <p class="text-[11px] text-slate-400 truncate">${escapeHtml(u.email || "")}</p>
+            </div>
           </button>
         `;
       }).join("");
@@ -940,721 +1336,79 @@
     };
 
     function renderDmMessages() {
-      const headerEl = document.getElementById("dm-chat-header");
-      const boxEl = document.getElementById("dm-messages-box");
-      const inputEl = document.getElementById("dm-input");
-      const btnEl = document.getElementById("dm-send-btn");
+      const header = document.getElementById("dm-chat-header");
+      const box = document.getElementById("dm-messages-box");
+      const input = document.getElementById("dm-input");
+      const btn = document.getElementById("dm-send-btn");
+      if (!header || !box || !currentUser) return;
 
-      if (!selectedDmPeerUid) {
-        headerEl.innerHTML = `<span class="text-sm font-semibold text-slate-500">Bir kişi seçin</span>`;
-        boxEl.innerHTML = `<p class="text-center text-xs text-slate-400 py-10">Mesajlaşmaya başlamak için soldan bir kişi seçin.</p>`;
-        inputEl.disabled = true;
-        btnEl.disabled = true;
+      if (!selectedDmPeerUid || !usersDirectory[selectedDmPeerUid]) {
+        header.innerHTML = `<span class="text-sm font-semibold text-slate-500">Bir kişi seçin</span>`;
+        box.innerHTML = `<p class="text-center text-xs text-slate-400 py-10">Mesajlaşmaya başlamak için soldan bir kişi seçin.</p>`;
+        input.disabled = true;
+        btn.disabled = true;
         return;
       }
 
-      const peer = usersDirectory[selectedDmPeerUid] || { uid: selectedDmPeerUid, name: "Canlar Üyesi", photoURL: "" };
-      headerEl.innerHTML = `
+      const peer = usersDirectory[selectedDmPeerUid];
+      header.innerHTML = `
         ${buildAvatarBadgeHtml(peer.photoURL, peer.name, "w-8 h-8 text-xs")}
         <div>
           <p class="text-sm font-bold text-slate-800">${escapeHtml(peer.name)}</p>
           <p class="text-[11px] text-slate-400">Özel Sohbet</p>
         </div>
       `;
+      input.disabled = false;
+      btn.disabled = false;
 
-      inputEl.disabled = false;
-      btnEl.disabled = false;
-
-      const thread = allMessages
-        .filter(m =>
-          (m.senderId === currentUser.uid && m.receiverId === selectedDmPeerUid) ||
-          (m.senderId === selectedDmPeerUid && m.receiverId === currentUser.uid)
-        )
-        .sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0));
+      const thread = allMessages.filter(m =>
+        (m.senderId === currentUser.uid && m.receiverId === selectedDmPeerUid) ||
+        (m.senderId === selectedDmPeerUid && m.receiverId === currentUser.uid)
+      );
 
       if (thread.length === 0) {
-        boxEl.innerHTML = `<p class="text-center text-xs text-slate-400 py-10">Henüz mesaj yok. İlk mesajı gönderin!</p>`;
+        box.innerHTML = `<p class="text-center text-xs text-slate-400 py-10">Henüz mesaj yok. İlk mesajı gönderin!</p>`;
         return;
       }
 
-      boxEl.innerHTML = thread.map(m => {
+      box.innerHTML = thread.map(m => {
         const mine = m.senderId === currentUser.uid;
         return `
           <div class="flex ${mine ? "justify-end" : "justify-start"}">
-            <div class="max-w-[78%] rounded-2xl px-3.5 py-2 text-sm shadow-sm ${
-              mine
-                ? "bg-blue-600 text-white rounded-br-sm"
-                : "bg-white text-slate-800 border border-slate-200 rounded-bl-sm"
-            }">
+            <div class="max-w-[78%] px-3.5 py-2 rounded-2xl text-xs ${mine ? "bg-blue-600 text-white rounded-br-sm" : "bg-white border border-slate-200 text-slate-800 rounded-bl-sm"}">
               <p class="break-words">${escapeHtml(m.text)}</p>
-              <p class="text-[10px] mt-1 ${mine ? "text-blue-100" : "text-slate-400"}">${formatTimeShort(m.createdAt)}</p>
+              <span class="block text-[10px] mt-1 ${mine ? "text-blue-100" : "text-slate-400"}">${escapeHtml(formatTime(m.createdAt))}</span>
             </div>
           </div>
         `;
       }).join("");
-
-      boxEl.scrollTop = boxEl.scrollHeight;
+      box.scrollTop = box.scrollHeight;
     }
 
     window.sendDirectMessage = async function(e) {
       e.preventDefault();
-      if (!selectedDmPeerUid || !currentUser) return;
+      if (!currentUser || !selectedDmPeerUid) return;
       const input = document.getElementById("dm-input");
       const text = input.value.trim();
       if (!text) return;
 
-      input.value = "";
-
-      if (isFirebaseConfigured) {
-        try {
-          await addDoc(collection(db, "messages"), {
-            senderId: currentUser.uid,
-            senderName: currentUser.name,
-            receiverId: selectedDmPeerUid,
-            text,
-            createdAt: serverTimestamp()
-          });
-        } catch (err) {
-          alert("Mesaj gönderilemedi: " + err.message);
-        }
-      } else {
-        allMessages.push({
-          id: "msg-" + Date.now(),
-          senderId: currentUser.uid,
-          senderName: currentUser.name,
-          receiverId: selectedDmPeerUid,
-          text,
-          createdAt: Date.now()
-        });
-        localStorage.setItem(DEMO_MESSAGES_KEY, JSON.stringify(allMessages));
-        renderDmMessages();
-      }
-    };
-
-    function subscribeFirebaseMessages() {
-      const q = query(collection(db, "messages"), orderBy("createdAt", "asc"));
-      unsubscribeMessages = onSnapshot(q, (snapshot) => {
-        allMessages = snapshot.docs.map(d => {
-          const data = d.data();
-          return {
-            id: d.id,
-            ...data,
-            createdAt: data.createdAt ? data.createdAt.toMillis() : Date.now()
-          };
-        });
-        if (currentView === "messages") {
-          renderDmMessages();
-        }
-      });
-    }
-
-    function loadDemoMessages() {
-      allMessages = JSON.parse(localStorage.getItem(DEMO_MESSAGES_KEY) || "[]");
-      if (currentView === "messages") {
-        renderDmMessages();
-      }
-    }
-
-    // AUTH İŞLEMLERİ
-    window.switchAuthTab = function(tab) {
-      const loginForm = document.getElementById("login-form");
-      const regForm = document.getElementById("register-form");
-      const tabLogin = document.getElementById("tab-login");
-      const tabReg = document.getElementById("tab-register");
-      hideAlert();
-
-      if (tab === "login") {
-        loginForm.classList.remove("hidden");
-        regForm.classList.add("hidden");
-        tabLogin.className = "flex-1 pb-3 text-center font-semibold text-blue-600 border-b-2 border-blue-600 transition";
-        tabReg.className = "flex-1 pb-3 text-center font-semibold text-slate-500 hover:text-slate-700 transition";
-      } else {
-        loginForm.classList.add("hidden");
-        regForm.classList.remove("hidden");
-        tabReg.className = "flex-1 pb-3 text-center font-semibold text-blue-600 border-b-2 border-blue-600 transition";
-        tabLogin.className = "flex-1 pb-3 text-center font-semibold text-slate-500 hover:text-slate-700 transition";
-      }
-    };
-
-    function showAlert(msg, isError = true) {
-      const box = document.getElementById("auth-alert");
-      box.textContent = msg;
-      box.className = isError
-        ? "mb-4 p-3 rounded-lg text-sm bg-rose-50 text-rose-700 border border-rose-200"
-        : "mb-4 p-3 rounded-lg text-sm bg-emerald-50 text-emerald-700 border border-emerald-200";
-      box.classList.remove("hidden");
-    }
-
-    function hideAlert() {
-      document.getElementById("auth-alert").classList.add("hidden");
-    }
-
-    window.handleRegister = async function(e) {
-      e.preventDefault();
-      hideAlert();
-      const name = document.getElementById("reg-name").value.trim();
-      const email = document.getElementById("reg-email").value.trim().toLowerCase();
-      const password = document.getElementById("reg-password").value;
-
-      if (!name || !email || password.length < 6) {
-        showAlert("Lütfen tüm alanları doldurun ve en az 6 karakterli bir şifre belirleyin.");
-        return;
-      }
-
-      if (isFirebaseConfigured) {
-        try {
-          const cred = await createUserWithEmailAndPassword(auth, email, password);
-          await updateProfile(cred.user, { displayName: name });
-          await setDoc(doc(db, "users", cred.user.uid), {
-            name,
-            email,
-            photoURL: "",
-            coverURL: ""
-          });
-          currentUser = { uid: cred.user.uid, name, email, photoURL: "", coverURL: "" };
-          viewedProfileUid = currentUser.uid;
-          showAppScreen();
-        } catch (err) {
-          showAlert("Kayıt hatası: " + translateFirebaseError(err.code));
-        }
-      } else {
-        const users = JSON.parse(localStorage.getItem(DEMO_USERS_KEY) || "[]");
-        if (users.some(u => u.email === email)) {
-          showAlert("Bu e-posta adresi zaten kayıtlı.");
-          return;
-        }
-        const newUser = { uid: "user-" + Date.now(), name, email, password, photoURL: "", coverURL: "" };
-        users.push(newUser);
-        localStorage.setItem(DEMO_USERS_KEY, JSON.stringify(users));
-
-        currentUser = { uid: newUser.uid, name: newUser.name, email: newUser.email, photoURL: "", coverURL: "" };
-        viewedProfileUid = currentUser.uid;
-        usersDirectory[currentUser.uid] = { ...currentUser };
-        localStorage.setItem(DEMO_SESSION_KEY, JSON.stringify(currentUser));
-        showAppScreen();
-        loadDemoPosts();
-        loadDemoMessages();
-      }
-    };
-
-    window.handleLogin = async function(e) {
-      e.preventDefault();
-      hideAlert();
-      const email = document.getElementById("login-email").value.trim().toLowerCase();
-      const password = document.getElementById("login-password").value;
-
-      if (isFirebaseConfigured) {
-        try {
-          await signInWithEmailAndPassword(auth, email, password);
-        } catch (err) {
-          showAlert("Giriş başarısız: " + translateFirebaseError(err.code));
-        }
-      } else {
-        const users = JSON.parse(localStorage.getItem(DEMO_USERS_KEY) || "[]");
-        const found = users.find(u => u.email === email && u.password === password);
-        if (!found) {
-          showAlert("E-posta veya şifre hatalı. Demo modda önce 'Kayıt Ol' sekmesinden hesap açabilirsiniz.");
-          return;
-        }
-        currentUser = { uid: found.uid, name: found.name, email: found.email, photoURL: "", coverURL: "" };
-        viewedProfileUid = currentUser.uid;
-        usersDirectory[currentUser.uid] = { ...currentUser };
-        localStorage.setItem(DEMO_SESSION_KEY, JSON.stringify(currentUser));
-        showAppScreen();
-        loadDemoPosts();
-        loadDemoMessages();
-      }
-    };
-
-    window.quickDemoLogin = function() {
-      currentUser = { uid: "demo-user", name: "Misafir Kullanıcı", email: "misafir@canlar.app", photoURL: "", coverURL: "" };
-      viewedProfileUid = currentUser.uid;
-      usersDirectory[currentUser.uid] = { ...currentUser };
-      localStorage.setItem(DEMO_SESSION_KEY, JSON.stringify(currentUser));
-      showAppScreen();
-      loadDemoPosts();
-      loadDemoMessages();
-    };
-
-    window.handleLogout = async function() {
-      if (isFirebaseConfigured) {
-        await signOut(auth);
-      } else {
-        localStorage.removeItem(DEMO_SESSION_KEY);
-        currentUser = null;
-        showAuthScreen();
-      }
-    };
-
-    function translateFirebaseError(code) {
-      const map = {
-        "auth/email-already-in-use": "Bu e-posta adresi zaten kullanımda.",
-        "auth/invalid-email": "Geçersiz bir e-posta adresi girdiniz.",
-        "auth/weak-password": "Şifre en az 6 karakter olmalıdır.",
-        "auth/user-not-found": "Bu e-posta ile kayıtlı kullanıcı bulunamadı.",
-        "auth/wrong-password": "Girdiğiniz şifre yanlış.",
-        "auth/invalid-credential": "E-posta veya şifre hatalı."
-      };
-      return map[code] || code;
-    }
-
-    // MEDYA SEÇİMİ VE GÖNDERİ PAYLAŞMA
-    window.triggerFileSelect = function(acceptType) {
-      const input = document.getElementById("media-input");
-      input.accept = acceptType;
-      input.click();
-    };
-
-    window.handleMediaSelect = function(e) {
-      const file = e.target.files[0];
-      if (!file) return;
-
-      clearSelectedMedia(false);
-
-      selectedFile = file;
-      const objectUrl = URL.createObjectURL(file);
-      const wrapper = document.getElementById("media-preview-wrapper");
-      const imgPrev = document.getElementById("image-preview");
-      const vidPrev = document.getElementById("video-preview");
-
-      wrapper.classList.remove("hidden");
-
-      if (file.type.startsWith("image/")) {
-        selectedMediaType = "image";
-        imgPrev.src = objectUrl;
-        imgPrev.classList.remove("hidden");
-        vidPrev.classList.add("hidden");
-      } else if (file.type.startsWith("video/")) {
-        selectedMediaType = "video";
-        vidPrev.src = objectUrl;
-        vidPrev.classList.remove("hidden");
-        imgPrev.classList.add("hidden");
-      }
-    };
-
-    window.clearSelectedMedia = function(resetInput = true) {
-      const imgPrev = document.getElementById("image-preview");
-      const vidPrev = document.getElementById("video-preview");
-      if (imgPrev.src.startsWith("blob:")) URL.revokeObjectURL(imgPrev.src);
-      if (vidPrev.src.startsWith("blob:")) URL.revokeObjectURL(vidPrev.src);
-
-      imgPrev.src = "";
-      vidPrev.src = "";
-      imgPrev.classList.add("hidden");
-      vidPrev.classList.add("hidden");
-      document.getElementById("media-preview-wrapper").classList.add("hidden");
-
-      selectedFile = null;
-      selectedMediaType = null;
-      if (resetInput) document.getElementById("media-input").value = "";
-    };
-
-    window.publishPost = async function() {
-      const text = document.getElementById("post-text").value.trim();
-      if (!text && !selectedFile) {
-        alert("Paylaşmak için bir yazı yazın veya fotoğraf/video seçin.");
-        return;
-      }
-
-      const btn = document.getElementById("publish-btn");
-      btn.disabled = true;
-
-      if (isFirebaseConfigured) {
-        try {
-          let mediaUrl = "";
-          if (selectedFile) {
-            const progressWrap = document.getElementById("upload-progress-wrap");
-            const progressBar = document.getElementById("upload-progress-bar");
-            const progressText = document.getElementById("upload-progress-text");
-            progressWrap.classList.remove("hidden");
-
-            const filePath = `posts/${currentUser.uid}/${Date.now()}_${selectedFile.name}`;
-            mediaUrl = await uploadRawFileToFirebase(selectedFile, filePath, (pct) => {
-              progressBar.style.width = pct + "%";
-              progressText.textContent = "%" + pct;
-            });
-          }
-
-          await addDoc(collection(db, "posts"), {
-            authorId: currentUser.uid,
-            authorName: currentUser.name,
-            authorPhoto: currentUser.photoURL || "",
-            text,
-            mediaUrl,
-            mediaType: selectedMediaType || "",
-            createdAt: serverTimestamp(),
-            likes: [],
-            comments: []
-          });
-
-          document.getElementById("post-text").value = "";
-          clearSelectedMedia();
-        } catch (err) {
-          alert("Paylaşım sırasında hata oluştu: " + err.message);
-        } finally {
-          btn.disabled = false;
-          document.getElementById("upload-progress-wrap").classList.add("hidden");
-        }
-      } else {
-        let blobUrl = "";
-        if (selectedFile) {
-          blobUrl = URL.createObjectURL(selectedFile);
-        }
-
-        const newPost = {
-          id: "post-" + Date.now(),
-          authorId: currentUser.uid,
-          authorName: currentUser.name,
-          authorPhoto: currentUser.photoURL || "",
-          text,
-          mediaUrl: blobUrl,
-          mediaType: selectedMediaType || "",
-          createdAt: Date.now(),
-          likes: [],
-          comments: []
-        };
-
-        allPosts.unshift(newPost);
-        saveDemoPostsMetadata();
-        renderPosts();
-
-        document.getElementById("post-text").value = "";
-        clearSelectedMedia();
-        btn.disabled = false;
-      }
-    };
-
-    window.deletePost = async function(postId) {
-      const post = allPosts.find(p => p.id === postId);
-      if (!post || !currentUser || post.authorId !== currentUser.uid) return;
-      if (!confirm("Bu gönderiyi kalıcı olarak silmek istediğine emin misin?")) return;
-
-      if (isFirebaseConfigured) {
-        try {
-          await deleteDoc(doc(db, "posts", postId));
-        } catch (err) {
-          alert("Gönderi silinirken hata oluştu: " + err.message);
-        }
-      } else {
-        if (post.mediaUrl && post.mediaUrl.startsWith("blob:")) {
-          URL.revokeObjectURL(post.mediaUrl);
-        }
-        allPosts = allPosts.filter(p => p.id !== postId);
-        saveDemoPostsMetadata();
-        renderPosts();
-      }
-    };
-
-    function subscribeFirebaseUsers() {
-      unsubscribeUsers = onSnapshot(collection(db, "users"), (snapshot) => {
-        const dir = {};
-        snapshot.docs.forEach(d => {
-          dir[d.id] = { uid: d.id, ...d.data() };
-        });
-        usersDirectory = dir;
-        if (currentView === "profile") renderProfileCard();
-        if (currentView === "messages") renderDmUserList();
-        renderPosts();
-      });
-    }
-
-    function subscribeFirebasePosts() {
-      const q = query(collection(db, "posts"), orderBy("createdAt", "desc"));
-      unsubscribePosts = onSnapshot(q, (snapshot) => {
-        allPosts = snapshot.docs.map((docSnap) => {
-          const data = docSnap.data();
-          const commentsWithIds = (data.comments || []).map((c, idx) => ({
-            ...c,
-            id: c.id || `c-${docSnap.id}-${idx}`
-          }));
-          return {
-            id: docSnap.id,
-            ...data,
-            comments: commentsWithIds,
-            createdAt: data.createdAt ? data.createdAt.toMillis() : Date.now()
-          };
-        });
-        if (currentView === "profile") renderProfileCard();
-        renderPosts();
-      });
-    }
-
-    function loadDemoPosts() {
-      const saved = JSON.parse(localStorage.getItem(DEMO_POSTS_KEY) || "[]");
-      allPosts = saved.map(p => ({
-        ...p,
-        comments: (p.comments || []).map((c, idx) => ({
-          ...c,
-          id: c.id || `c-${p.id}-${idx}`
-        }))
-      }));
-      renderPosts();
-    }
-
-    function saveDemoPostsMetadata() {
-      const lightweight = allPosts.map(p => ({
-        ...p,
-        authorPhoto: p.authorPhoto && p.authorPhoto.startsWith("blob:") ? "" : (p.authorPhoto || ""),
-        mediaUrl: p.mediaUrl && p.mediaUrl.startsWith("blob:") ? "" : p.mediaUrl,
-        mediaType: p.mediaUrl && p.mediaUrl.startsWith("blob:") ? "" : p.mediaType,
-        comments: (p.comments || []).map(c => ({
-          ...c,
-          authorPhoto: c.authorPhoto && c.authorPhoto.startsWith("blob:") ? "" : (c.authorPhoto || "")
-        }))
-      }));
-      localStorage.setItem(DEMO_POSTS_KEY, JSON.stringify(lightweight));
-    }
-
-    window.toggleLike = async function(postId) {
-      const post = allPosts.find(p => p.id === postId);
-      if (!post) return;
-      const likes = post.likes || [];
-      const hasLiked = likes.includes(currentUser.uid);
-
-      if (isFirebaseConfigured) {
-        const postRef = doc(db, "posts", postId);
-        await updateDoc(postRef, {
-          likes: hasLiked ? arrayRemove(currentUser.uid) : arrayUnion(currentUser.uid)
-        });
-      } else {
-        if (hasLiked) {
-          post.likes = likes.filter(id => id !== currentUser.uid);
-        } else {
-          post.likes = [...likes, currentUser.uid];
-        }
-        saveDemoPostsMetadata();
-        renderPosts();
-      }
-    };
-
-    window.addComment = async function(e, postId) {
-      e.preventDefault();
-      const input = document.getElementById(`comment-input-${postId}`);
-      const text = input.value.trim();
-      if (!text) return;
-
-      const commentObj = {
-        id: "cmt-" + Date.now() + "-" + Math.random().toString(36).slice(2, 6),
-        authorId: currentUser.uid,
-        authorName: currentUser.name,
-        authorPhoto: currentUser.photoURL || "",
+      const msgObj = {
+        senderId: currentUser.uid,
+        senderName: currentUser.name,
+        receiverId: selectedDmPeerUid,
         text,
         createdAt: Date.now()
       };
 
-      if (isFirebaseConfigured) {
-        const postRef = doc(db, "posts", postId);
-        await updateDoc(postRef, {
-          comments: arrayUnion(commentObj)
-        });
+      if (isFirebaseConfigured && db) {
+        await addDoc(collection(db, "messages"), msgObj);
       } else {
-        const post = allPosts.find(p => p.id === postId);
-        if (post) {
-          post.comments = [...(post.comments || []), commentObj];
-          saveDemoPostsMetadata();
-          renderPosts();
-        }
+        allMessages = [...allMessages, { id: "msg-" + Date.now(), ...msgObj }];
+        saveDemoMessages();
+        renderDmMessages();
       }
       input.value = "";
     };
-
-    window.deleteComment = async function(postId, commentId) {
-      const post = allPosts.find(p => p.id === postId);
-      if (!post || !currentUser) return;
-
-      const targetComment = (post.comments || []).find(c => c.id === commentId);
-      if (!targetComment || targetComment.authorId !== currentUser.uid) return;
-      if (!confirm("Bu yorumu silmek istiyor musun?")) return;
-
-      const updatedComments = (post.comments || []).filter(c => c.id !== commentId);
-
-      if (isFirebaseConfigured) {
-        try {
-          const postRef = doc(db, "posts", postId);
-          await updateDoc(postRef, { comments: updatedComments });
-        } catch (err) {
-          alert("Yorum silinirken hata oluştu: " + err.message);
-        }
-      } else {
-        post.comments = updatedComments;
-        saveDemoPostsMetadata();
-        renderPosts();
-      }
-    };
-
-    // SAYFALAMA ("DAHA FAZLA GÖSTER")
-    window.loadMorePosts = function() {
-      visiblePostLimit += POST_PAGE_SIZE;
-      renderPosts();
-    };
-
-    function resolveUserPhoto(uid, fallbackPhoto) {
-      if (currentUser && uid === currentUser.uid) return currentUser.photoURL || "";
-      if (usersDirectory[uid] && usersDirectory[uid].photoURL) return usersDirectory[uid].photoURL;
-      return fallbackPhoto || "";
-    }
-
-    function renderPosts() {
-      const container = document.getElementById("posts-container");
-      const filtered = currentView === "profile"
-        ? allPosts.filter(p => p.authorId === (viewedProfileUid || currentUser.uid))
-        : allPosts;
-
-      const totalLikesCount = allPosts.reduce((sum, p) => sum + (p.likes ? p.likes.length : 0), 0);
-      document.getElementById("stat-total-posts").textContent = allPosts.length;
-      document.getElementById("stat-total-likes").textContent = totalLikesCount;
-      document.getElementById("feed-count").textContent = `${filtered.length} gönderi`;
-
-      if (filtered.length === 0) {
-        container.innerHTML = `
-          <div class="bg-white rounded-2xl p-8 text-center border border-slate-100 shadow-sm">
-            <p class="text-slate-500 text-sm">Henüz gösterilecek bir gönderi yok.</p>
-          </div>
-        `;
-        document.getElementById("load-more-wrap").classList.add("hidden");
-        return;
-      }
-
-      const sliceToShow = filtered.slice(0, visiblePostLimit);
-      const hasMore = filtered.length > visiblePostLimit;
-      document.getElementById("load-more-wrap").classList.toggle("hidden", !hasMore);
-
-      container.innerHTML = sliceToShow.map(post => {
-        const likes = post.likes || [];
-        const comments = post.comments || [];
-        const isLiked = likes.includes(currentUser.uid);
-        const isOwnPost = currentUser && post.authorId === currentUser.uid;
-        const dateStr = formatDate(post.createdAt);
-        const authorPhoto = resolveUserPhoto(post.authorId, post.authorPhoto);
-        const authorAvatarHtml = buildAvatarBadgeHtml(authorPhoto, post.authorName, "w-10 h-10 text-base");
-
-        const deletePostBtnHtml = isOwnPost
-          ? `<button type="button" onclick="deletePost('${post.id}')" title="Gönderiyi Sil"
-               class="ml-auto px-2.5 py-1 rounded-lg text-xs font-semibold text-rose-600 hover:bg-rose-50 transition">
-               🗑️ Sil
-             </button>`
-          : "";
-
-        let mediaHtml = "";
-        if (post.mediaUrl && post.mediaType === "image") {
-          mediaHtml = `
-            <div class="mt-3 rounded-xl overflow-hidden bg-slate-100 border border-slate-200">
-              <img src="${post.mediaUrl}" alt="Gönderi görseli" loading="lazy" class="w-full max-h-[500px] object-contain mx-auto" />
-            </div>
-          `;
-        } else if (post.mediaUrl && post.mediaType === "video") {
-          mediaHtml = `
-            <div class="mt-3 rounded-xl overflow-hidden bg-black border border-slate-200">
-              <video src="${post.mediaUrl}" controls preload="metadata" class="w-full max-h-[500px] mx-auto"></video>
-            </div>
-          `;
-        }
-
-        const commentsHtml = comments.map(c => {
-          const cPhoto = resolveUserPhoto(c.authorId, c.authorPhoto);
-          const cAvatar = cPhoto
-            ? `<img src="${cPhoto}" alt="${escapeHtml(c.authorName)}" class="w-7 h-7 rounded-full object-cover flex-shrink-0 cursor-pointer" onclick="openUserProfile('${c.authorId}')" />`
-            : `<div onclick="openUserProfile('${c.authorId}')" class="w-7 h-7 rounded-full bg-slate-200 text-slate-700 flex-shrink-0 flex items-center justify-center font-bold text-xs cursor-pointer">${escapeHtml((c.authorName || "K").charAt(0).toUpperCase())}</div>`;
-
-          const canDeleteComment = currentUser && c.authorId === currentUser.uid;
-          const deleteCommentBtnHtml = canDeleteComment
-            ? `<button type="button" onclick="deleteComment('${post.id}', '${c.id}')" title="Yorumu Sil"
-                 class="text-xs text-slate-400 hover:text-rose-600 px-1.5 py-0.5 rounded transition self-center">
-                 ✕
-               </button>`
-            : "";
-
-          return `
-            <div class="flex items-start gap-2 text-sm">
-              ${cAvatar}
-              <div class="bg-slate-100 rounded-2xl px-3 py-2 flex-1">
-                <button type="button" onclick="openUserProfile('${c.authorId}')" class="font-bold text-xs text-slate-800 hover:underline text-left">
-                  ${escapeHtml(c.authorName)}
-                </button>
-                <p class="text-slate-700 text-sm break-words">${escapeHtml(c.text)}</p>
-              </div>
-              ${deleteCommentBtnHtml}
-            </div>
-          `;
-        }).join("");
-
-        return `
-          <article class="bg-white rounded-2xl p-4 md:p-5 shadow-sm border border-slate-100 space-y-3">
-            <div class="flex items-center gap-3">
-              <div onclick="openUserProfile('${post.authorId}')" class="cursor-pointer">
-                ${authorAvatarHtml}
-              </div>
-              <div>
-                <button type="button" onclick="openUserProfile('${post.authorId}')" class="font-bold text-slate-800 text-sm md:text-base hover:underline text-left">
-                  ${escapeHtml(post.authorName)}
-                </button>
-                <p class="text-xs text-slate-400">${dateStr}</p>
-              </div>
-              ${deletePostBtnHtml}
-            </div>
-
-            ${post.text ? `<p class="text-slate-800 text-sm md:text-base whitespace-pre-line break-words">${escapeHtml(post.text)}</p>` : ""}
-
-            ${mediaHtml}
-
-            <div class="flex items-center justify-between text-xs text-slate-500 pt-2 border-t border-slate-100">
-              <span>👍 ${likes.length} beğeni</span>
-              <span>💬 ${comments.length} yorum</span>
-            </div>
-
-            <div class="grid grid-cols-2 gap-2 pt-1 border-t border-slate-100">
-              <button onclick="toggleLike('${post.id}')"
-                class="py-2 rounded-xl font-semibold text-sm flex items-center justify-center gap-2 transition ${
-                  isLiked ? "bg-blue-50 text-blue-600" : "text-slate-600 hover:bg-slate-100"
-                }">
-                <span>${isLiked ? "💙" : "👍"}</span>
-                <span>${isLiked ? "Beğenildi" : "Beğen"}</span>
-              </button>
-              <button onclick="document.getElementById('comment-input-${post.id}').focus()"
-                class="py-2 rounded-xl font-semibold text-sm text-slate-600 hover:bg-slate-100 flex items-center justify-center gap-2 transition">
-                <span>💬</span>
-                <span>Yorum Yap</span>
-              </button>
-            </div>
-
-            <div class="pt-2 space-y-2.5">
-              ${commentsHtml}
-              <form onsubmit="addComment(event, '${post.id}')" class="flex items-center gap-2 pt-1">
-                <input type="text" id="comment-input-${post.id}" placeholder="Bir yorum yaz..."
-                  class="flex-1 px-3.5 py-2 rounded-full bg-slate-100 text-sm focus:bg-white focus:ring-2 focus:ring-blue-500 outline-none border border-transparent focus:border-blue-500" />
-                <button type="submit" class="px-4 py-2 rounded-full bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition">
-                  Gönder
-                </button>
-              </form>
-            </div>
-          </article>
-        `;
-      }).join("");
-    }
-
-    function formatDate(timestamp) {
-      if (!timestamp) return "Az önce";
-      const d = new Date(timestamp);
-      return d.toLocaleDateString("tr-TR", {
-        day: "numeric", month: "long", year: "numeric",
-        hour: "2-digit", minute: "2-digit"
-      });
-    }
-
-    function formatTimeShort(timestamp) {
-      if (!timestamp) return "";
-      const d = new Date(timestamp);
-      return d.toLocaleTimeString("tr-TR", { hour: "2-digit", minute: "2-digit" });
-    }
-
-    function escapeHtml(str) {
-      if (!str) return "";
-      return String(str)
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
-    }
 
     initApp();
   </script>
